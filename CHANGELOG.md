@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.1.18](https://github.com/jobtrek/ex-fp/compare/v0.1.17...v0.1.18) (2026-11-30)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump the development-dependencies group with 3 updates ([#48](https://github.com/jobtrek/ex-fp/issues/48)) ([4b13434](https://github.com/jobtrek/ex-fp/commit/4b13434ddf7ef8bffbd90166cecbf22e40e3a0fb))
+* **deps:** bump jobtrek/sw-action from 1.8.0 to 1.8.1 ([#47](https://github.com/jobtrek/ex-fp/issues/47)) ([054ca4f](https://github.com/jobtrek/ex-fp/commit/054ca4f0807a285bc45caa116f965ae5c72b47f3))
+
+## [0.1.17](https://github.com/jobtrek/ex-fp/compare/v0.1.16...v0.1.17) (2026-11-18)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump the development-dependencies group with 3 updates ([#45](https://github.com/jobtrek/ex-fp/issues/45)) ([878b585](https://github.com/jobtrek/ex-fp/commit/878b5855030d17e946cf81012aae9c579674ed64))
+* **deps:** bump peter-evans/create-pull-request from 8.1.2 to 8.1.3 ([#44](https://github.com/jobtrek/ex-fp/issues/44)) ([1464efc](https://github.com/jobtrek/ex-fp/commit/1464efc2c95545d77a8b1fe657bac19bb5a96911))
+
 ## [0.1.16](https://github.com/jobtrek/ex-fp/compare/v0.1.15...v0.1.16) (2026-11-16)
 
 
