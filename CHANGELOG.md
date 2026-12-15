@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.19](https://github.com/jobtrek/ex-fp/compare/v0.1.18...v0.1.19) (2026-12-15)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump the development-dependencies group with 2 updates ([#50](https://github.com/jobtrek/ex-fp/issues/50)) ([4e9f309](https://github.com/jobtrek/ex-fp/commit/4e9f309eeaefe8134f1e01110a0154ab7300b176))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 ([#51](https://github.com/jobtrek/ex-fp/issues/51)) ([f82e280](https://github.com/jobtrek/ex-fp/commit/f82e280d85031ebe45292ac29d03c715c5875055))
+
 ## [0.1.18](https://github.com/jobtrek/ex-fp/compare/v0.1.17...v0.1.18) (2026-11-30)
 
 
